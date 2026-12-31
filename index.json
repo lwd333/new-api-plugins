@@ -5046,10 +5046,39 @@
         "jev-preview"
       ],
       "task": true,
-      "provider": false,
+      "provider": true,
       "transform": false,
-      "latest": "1.2.0",
+      "latest": "1.3.0",
       "versions": [
+        {
+          "version": "1.3.0",
+          "path": "plugins/tasks/typesafe/1.3.0/plugin.js",
+          "sha256": "7cdc3d9bd14f75af6403daa57056fcf8f60a396a7f78fd512e0d0423715e5267",
+          "minApiVersion": 1,
+          "kind": "task",
+          "baseUrl": "https://api.typesafe.ai",
+          "auth": "api_key",
+          "readme": {
+            "path": "plugins/tasks/typesafe/README.md",
+            "sha256": "f0d1f6eecbc319e5bd8e0d684feda6f36d2dbeb867bcded5da08cab07c63862f",
+            "translations": {
+              "zh-CN": {
+                "path": "plugins/tasks/typesafe/README.zh-CN.md",
+                "sha256": "b31bd35225620342e67971f9051869ec130e0bfaad9cb329ad99f359705fc3c9"
+              }
+            }
+          },
+          "changelog": {
+            "path": "plugins/tasks/typesafe/1.3.0/CHANGELOG.md",
+            "sha256": "eb94e292f5274c3d397f968179c5e89cf8379fdac44263a1ac43234b4324c0d3",
+            "translations": {
+              "zh-CN": {
+                "path": "plugins/tasks/typesafe/1.3.0/CHANGELOG.zh-CN.md",
+                "sha256": "7314bdb73c1904f95a286add19c8fe1d4a030a362681af3df6c2be01b76482a3"
+              }
+            }
+          }
+        },
         {
           "version": "1.2.0",
           "path": "plugins/tasks/typesafe/1.2.0/plugin.js",
@@ -5060,11 +5089,11 @@
           "auth": "api_key",
           "readme": {
             "path": "plugins/tasks/typesafe/README.md",
-            "sha256": "30edd32d3732ffdacb9c96e9dffcd4dd850b0515a9d94e472958d90d07815309",
+            "sha256": "f0d1f6eecbc319e5bd8e0d684feda6f36d2dbeb867bcded5da08cab07c63862f",
             "translations": {
               "zh-CN": {
                 "path": "plugins/tasks/typesafe/README.zh-CN.md",
-                "sha256": "ea11d0468bec5d7a8af9e65bb841b2b7f004f21eb02e8c32d4e40d7e2e6d9664"
+                "sha256": "b31bd35225620342e67971f9051869ec130e0bfaad9cb329ad99f359705fc3c9"
               }
             }
           },
@@ -5089,11 +5118,11 @@
           "auth": "api_key",
           "readme": {
             "path": "plugins/tasks/typesafe/README.md",
-            "sha256": "30edd32d3732ffdacb9c96e9dffcd4dd850b0515a9d94e472958d90d07815309",
+            "sha256": "f0d1f6eecbc319e5bd8e0d684feda6f36d2dbeb867bcded5da08cab07c63862f",
             "translations": {
               "zh-CN": {
                 "path": "plugins/tasks/typesafe/README.zh-CN.md",
-                "sha256": "ea11d0468bec5d7a8af9e65bb841b2b7f004f21eb02e8c32d4e40d7e2e6d9664"
+                "sha256": "b31bd35225620342e67971f9051869ec130e0bfaad9cb329ad99f359705fc3c9"
               }
             }
           },
@@ -5118,11 +5147,11 @@
           "auth": "api_key",
           "readme": {
             "path": "plugins/tasks/typesafe/README.md",
-            "sha256": "30edd32d3732ffdacb9c96e9dffcd4dd850b0515a9d94e472958d90d07815309",
+            "sha256": "f0d1f6eecbc319e5bd8e0d684feda6f36d2dbeb867bcded5da08cab07c63862f",
             "translations": {
               "zh-CN": {
                 "path": "plugins/tasks/typesafe/README.zh-CN.md",
-                "sha256": "ea11d0468bec5d7a8af9e65bb841b2b7f004f21eb02e8c32d4e40d7e2e6d9664"
+                "sha256": "b31bd35225620342e67971f9051869ec130e0bfaad9cb329ad99f359705fc3c9"
               }
             }
           },

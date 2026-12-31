@@ -11,6 +11,7 @@ Answers typed questions about text, data or images with TypeSafe System One and 
 - Choose the Task Plugin (61) channel type and bind the TypeSafe plugin.
 - The key is a TypeSafe API key. See the [TypeSafe API docs](https://docs.typesafe.ai/api).
 - Leave the API address empty to use `https://api.typesafe.ai`. An address ending in `/v1` also works.
+- To use Cloudflare Workers AI or another System One-compatible gateway, enter its address as Base URL and adjust the plugin options on the channel: `api_style` (`auto` detects Cloudflare addresses containing `/client/v4/accounts/`, or choose `systemone`, `cloudflare_ai_run`, or `custom`), `endpoint_path` (default `/v1/systemone`, supports `{model}`), and `path_prefix` (for example `/typesafe`).
 - To use another New API gateway as the upstream, choose New API (60) and enter that gateway's address and one of its tokens. That gateway needs the TypeSafe plugin too.
 
 ## Models and endpoints
@@ -19,12 +20,17 @@ Answers typed questions about text, data or images with TypeSafe System One and 
 | --- | --- | --- |
 | `POST /v1/systemone` | Sends a System One request and returns TypeSafe's answers. | `jev-1.14.0`, `jev-1.13.0`, `jev-latest`, `jev-preview` |
 | `POST /typesafe/v1/systemone` | Same as above, under the plugin's own prefix. | Same as above |
+| `POST /v1/chat/completions` | Health-check probe used by New API's native channel test and passive recovery. Converts a simple chat request into a System One question and returns the answers as the assistant message. | Any model served by the channel |
 
 The official TypeSafe SDKs work with the gateway root as their base URL.
 Questions use the types `choice`, `score`, `noul` and `box`.
 Images go in `assets`, as base64 in JSON or as file parts that the SDKs upload. The plugin adds TypeSafe's image header to these requests.
 Send `TypeSafe-Danger-Zone-Long-Context: true` to use TypeSafe's long context.
 Errors from TypeSafe reach the client in TypeSafe's format.
+
+## Native channel testing
+
+The plugin's `POST /v1/chat/completions` route lets New API's native channel test probe a TypeSafe or System One-compatible channel with a real request. A successful probe returns 200, while upstream errors such as 401 or 429 are passed through so automatic disable and passive recovery work as they do for ordinary channels. No extra chat model is required: the route maps the test request to a `noul` health question and returns the answers as the assistant message.
 
 ## Billing
 
